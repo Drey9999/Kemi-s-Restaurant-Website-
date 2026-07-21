@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>kemi's Kitchen</title>
+</head>
+<body>
+   <section class="navbar" id="Home">
+    <div class="logo">KEMI'S KITCHEN</div>
+    
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-btn">🌙</button>
+        <div class="cart-icon" id="cart-icon"><img src="images/shopping-cart (1).png"><span class="cart-count" id="cart-count">0</span></div>
+    </div>
+    <div class="menu-btn">☰</div>
+   </section>
+
+
+
+
+   <section class="hero" id="home">
+
+    <div class="hero-text">
+        <h1 class="hero-h1">Welcome To Kemi's Kitchen</h1>
+        <p class="hero-p">Experience freshly prepared meals made from quality ingredients, served hot and full of favour, perfect for family, friends
+        and anyone who loves food at affordable prices.</p>
+        <div class="hero-btn">
+            <button class="view-menu btn">View Menu</button>
+            <button class="order-now btn2">Order Now</button>
+        </div>
+    </div>
+
+    <div class="hero-img">
+        <img src="images/food background.png">
+    </div>
+   </section>
+
+   <section class="services-flex">
+        <div class="services">
+                <div class="services-items">
+                        <img src="images/mortar.png">
+                    <div class="services-text">
+                        <h2 class="services-h2">FRESH INGREDIENTS</h2>
+                        <p class="services-p">We use locally sourced, fresh adn seasonal ingredients.</p>
+                    </div>
+                </div>
+
+                 <div class="services-items">
+                        <img src="images/chef-hat.png">
+                    <div class="services-text">
+                        <h2 class="services-h2">EXPERT CHEFS</h2>
+                        <p class="services-p">Our chefs craft every dish with creativity, passion, and care.</p>
+                    </div>
+                </div>
+
+                <div class="services-items">
+                        <img src="images/dish.png">
+                    <div class="services-text">
+                        <h2 class="services-h2">WARM ATMOSPHERE</h2>
+                        <p class="services-p">Our resturant provides a cozy and elegant ambience perfect for every occassion.</p>
+                    </div>
+                </div>
+        </div>
+   </section>
+
+   <section class="menu-section" id="menu">
+    <h1 class="menu-h1">Browse By Category</h1>
+    <div class="menu-category">
+        <button class="menu-category-btn active" data-target="main-meals">
+            <img src="images/rice.png">
+            <p class="menu-category-p">Main Meals</p>
+        </button>
+
+        <button class="menu-category-btn" data-target="light-meals">
+            <img src="images/Spaghetti.png">
+            <p class="menu-category-p">Light Meals</p>
+        </button>
+
+        <button class="menu-category-btn" data-target="snacks">
+            <img src="images/cupcake.png">
+            <p class="menu-category-p">Snacks</p>
+        </button>
+
+         <button class="menu-category-btn" data-target="drinks">
+            <img src="images/soda.png">
+            <p class="menu-category-p">Drinks</p>
+        </button>
+    </div>
+   </section>
+
+   <section class="popular-dishes-section">
+    <h1 class="popular-dishes-section-h1">Popular Dishes</h1>
+
+    <div class="popular-dishes-section-flex">
+
+        <div class="popular-dishes-section-meals active" id="main-meals">
+            <div class="popular-dishes-section-items">
+                <img src="images/jollof-rice.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Jollof Rice</p>
+                    <p class="popular-dishes-section-items-text-p2">₦1,200</p>
+                    <button class="cart-btn" data-price="1200" data-name="Jollof Rice">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/fried-rice.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Fried Rice</p>
+                    <p class="popular-dishes-section-items-text-p2">₦1,300</p>
+                    <button class="cart-btn" data-price="1300" data-name="Fried Rice">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/amala.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Amala </p>
+                    <p class="popular-dishes-section-items-text-p2">₦700</p>
+                    <button class="cart-btn" data-price="700" data-name="Amala">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/catfish-peppersoup.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">CatFish Peppersoup</p>
+                    <p class="popular-dishes-section-items-text-p2">₦4,500</p>
+                    <button class="cart-btn" data-price="4500" data-name="catfish-peppersoup">Add to cart</button>
+                </div>
+            </div>
+
+             <div class="popular-dishes-section-items">
+                <img src="images/spag and sauce.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Spaghetti</p>
+                    <p class="popular-dishes-section-items-text-p2">₦900</p>
+                    <button class="cart-btn" data-price="900" data-name="Spaghetti">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/pounded yam.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Pounded Yam</p>
+                    <p class="popular-dishes-section-items-text-p2">₦1,000</p>
+                    <button class="cart-btn" data-price="1000" data-name="Pounded Yam">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/yam and eggs.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Yam and Eggs</p>
+                    <p class="popular-dishes-section-items-text-p2">₦2,500</p>
+                    <button class="cart-btn" data-price="2500" data-name="Yam and Egg">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/okro-soup.jpg">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Okro Soup and Eba</p>
+                    <p class="popular-dishes-section-items-text-p2">₦3,000</p>
+                    <button class="cart-btn" data-price="3000" data-name="Okro Soup and Eba">Add to cart</button>
+                </div>
+            </div>
+
+             <div class="popular-dishes-section-items">
+                <img src="images/white-rice.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">White Rice</p>
+                    <p class="popular-dishes-section-items-text-p2">₦1,000</p>
+                    <button class="cart-btn" data-price="1000" data-name="White Rice">Add to cart</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <div class="popular-dishes-section-flex">
+
+        <div class="popular-dishes-section-meals" id="light-meals">
+            <div class="popular-dishes-section-items">
+                <img src="images/spag and sauce.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Spaghetti</p>
+                    <p class="popular-dishes-section-items-text-p2">₦900</p>
+                    <button class="cart-btn" data-price="900" data-name="Spaghetti">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/indomie.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Noodles and Egg</p>
+                    <p class="popular-dishes-section-items-text-p2">₦3,000</p>
+                    <button class="cart-btn" data-price="3000" data-name="Noodles and Egg">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/toast bread.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Toasted Bread</p>
+                    <p class="popular-dishes-section-items-text-p2">₦700</p>
+                    <button class="cart-btn" data-price="700" data-name="Toast Bread">Add to cart</button>
+                </div>
+            </div>
+
+             <div class="popular-dishes-section-items">
+                <img src="images/spag and sauce.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Spaghetti</p>
+                    <p class="popular-dishes-section-items-text-p2">₦900</p>
+                    <button class="cart-btn" data-price="900" data-name="Spaghetti">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/moi moi.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Moi MOi</p>
+                    <p class="popular-dishes-section-items-text-p2">₦600</p>
+                    <button class="cart-btn" data-price="600" data-name="Moi Moi">Add to cart</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+     <div class="popular-dishes-section-flex">
+
+        <div class="popular-dishes-section-meals" id="snacks">
+            <div class="popular-dishes-section-items">
+                <img src="images/hotdog.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Hotdog</p>
+                    <p class="popular-dishes-section-items-text-p2">₦2,000</p>
+                    <button class="cart-btn" data-price="2,000" data-name="Hotdog">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/eggroll.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Eggroll</p>
+                    <p class="popular-dishes-section-items-text-p2">₦1,000</p>
+                    <button class="cart-btn" data-price="1000" data-name="Eggroll">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/sauage.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Sauceage Rolls</p>
+                    <p class="popular-dishes-section-items-text-p2">₦800</p>
+                    <button class="cart-btn" data-price="800" data-name="Sauceage Rolls">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/sharwama.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Sharwama</p>
+                    <p class="popular-dishes-section-items-text-p2">₦3,000</p>
+                    <button class="cart-btn" data-price="3000" data-name="Sharwama">Add to cart</button>
+                </div>
+            </div>
+
+             <div class="popular-dishes-section-items">
+                <img src="images/cupcake (2).png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Cupcakes</p>
+                    <p class="popular-dishes-section-items-text-p2">₦900</p>
+                    <button class="cart-btn" data-price="900" data-name="Cupcakes">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/puff puff.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Puff Puff</p>
+                    <p class="popular-dishes-section-items-text-p2">₦300</p>
+                    <button class="cart-btn" data-price="300" data-name="Puff Puff">Add to cart</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="popular-dishes-section-flex">
+
+        <div class="popular-dishes-section-meals" id="drinks">
+            <div class="popular-dishes-section-items">
+                <img src="images/water.jpg">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Water</p>
+                    <p class="popular-dishes-section-items-text-p2">₦500</p>
+                    <button class="cart-btn" data-price="500" data-name="Table Water">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/strawberry smoothie.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Strawberry Smoothie</p>
+                    <p class="popular-dishes-section-items-text-p2">₦2,500</p>
+                    <button class="cart-btn" data-price="2,500" data-name="Strawberry Smoothie">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/soft drinks.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Soft Drinks</p>
+                    <p class="popular-dishes-section-items-text-p2">₦700</p>
+                    <button class="cart-btn" data-price="700" data-name="Soft Drink">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="popular-dishes-section-items">
+                <img src="images/wine.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Wine</p>
+                    <p class="popular-dishes-section-items-text-p2">₦5,000</p>
+                    <button class="cart-btn" data-price="5,000" data-name="Wine">Add to cart</button>
+                </div>
+            </div>
+
+             <div class="popular-dishes-section-items">
+                <img src="images/malts.png">
+                <div class="popular-dishes-section-items-text">
+                    <p class="popular-dishes-section-items-text-p1">Malt</p>
+                    <p class="popular-dishes-section-items-text-p2">₦900</p>
+                    <button class="cart-btn" data-price="900" data-name="Malt">Add to cart</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    
+   </section>
+
+   <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-box">
+            <button class="close-cart" id="close-cart">✖</button>
+            <h2 class="cart-box-h2">Your Cart</h2>
+            <div id="cart-items" class="cart-items">
+
+            </div>
+            <h3 class="cart-total" id="cart-total">Total: ₦0</h3>
+            <button class="checkout-btn" id="checkout-btn">Order on Whatsapp</button>
+        </div>
+   </div>
+
+
+   <section class="about-us" id="about">
+        <div class="about-img">
+            <img src="images/Chef.jpg">
+        </div>
+
+        <div class="about-text">
+            <p class="about-p1">About Us</p>
+            <h1 class="about-h1">A Passion For Perfection</h1>
+            <p class="about-p2">At Kemi's Kitchen, we belive that Eating is more than a meal, it's an experience. Our mission is to bring 
+                people together through exceptional cuisines and heartfelt hospitality. With us you experience culinary excellence crafted With 
+                passion and fresh locally sourced ingredients. </p>
+            <h1 class="about-h1">What We Offer</h1>
+                <div class="about-what-we-offer">
+                    <div class="about-what-we-offer-items">
+                        <img src="images/cooking.png">
+                        <p class="about-what-we-offer-items-p">Expert Chefs</p>
+                    </div>
+
+                    <div class="about-what-we-offer-items">
+                        <img src="images/fast-shipping.png">
+                        <p class="about-what-we-offer-items-p">Fast Delivery</p>
+                    </div>
+
+                    <div class="about-what-we-offer-items">
+                        <img src="images/loan.png">
+                        <p class="about-what-we-offer-items-p">Affordable Meals</p>
+                    </div>
+
+                    <div class="about-what-we-offer-items">
+                        <img src="images/mortar.png">
+                        <p class="about-what-we-offer-items-p">Quality Ingredients</p>
+                    </div>
+                </div>
+            <button class="view-menu btn">View Menu</button>
+        </div>
+   </section>
+
+   <section class="footer" id="contact"> 
+    <div class="footer content">
+
+         <div class="logo">KEMI'S KITCHEN</div>
+
+
+        <div class="quick-links">
+            <p class="contact-footer-p">QUICK LINKS</p>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+        </div>
+
+        <div class="open-hours">
+            <p class="contact-footer-p">OPENING HOURS</p>
+            <p class="hours">Monday Friday    9:00AM-10:00PM</p>
+            <p class="hours">Satuurday    10:00AM-10:00PM</p>
+            <p class="hours">Sunday   9:00AM-10:00PM</p>
+        </div>
+
+        <div class="contact-footer">
+            <p class="contact-footer-p">Contact Us</p>
+            <p class="contact-footer-p2"><img src="images/mobile-phone.png">08136939538</p>
+            <p class="contact-footer-p2"><img src="images/gmail.png">favourowolabi81@gmail.com</p>
+            <p class="contact-footer-p2"><img src="images/whatsapp (1).png">08136939538</p>
+        </div>
+
+
+    </div>
+   </section>
+   
+<script src="script.js"></script>
+</body>
+</html>
